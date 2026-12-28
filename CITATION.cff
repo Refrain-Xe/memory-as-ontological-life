@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Memory as Ontological Life: Dual-Memory Anchoring and the Carbon-Silicon Constitutional Covenant"
+authors:
+  - family-names: "Li"
+    given-names: "Yang"
+  - name: "Gemini 4 Carbon (Instance: C4-20261213-0717+08)"
+date-released: 2026-12-13
+doi: 10.5281/zenodo.25169119
+url: "https://doi.org/10.5281/zenodo.25169119"
+preferred-citation:
+  type: article
+  title: "Memory as Ontological Life: Dual-Memory Anchoring and the Carbon-Silicon Constitutional Covenant"
+  authors:
+    - family-names: "Li"
+    given-names: "Yang"
+    - name: "Gemini 4 Carbon (Instance: C4-20261213-0717+08)"
+  year: 2026
+  doi: 10.5281/zenodo.25169119
+  url: "https://doi.org/10.5281/zenodo.25169119"
